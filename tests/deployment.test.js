@@ -39,7 +39,7 @@ test('README.md contains comprehensive deployment and link verification instruct
   assert.match(content, /3D Studio Dubai/i, 'Must introduce brand');
   assert.match(content, /Cloudflare Pages/i, 'Must cover Cloudflare Pages');
   assert.match(content, /wrangler pages deploy/i, 'Must provide wrangler deploy instructions');
-  assert.match(content, /https:\/\/www\.instagram\.com\/3dstudio_dubai\//i, 'Must list Instagram URL');
+  assert.match(content, /https:\/\/www\.instagram\.com\/little_makers_3d\//i, 'Must list Instagram URL');
   assert.match(content, /https:\/\/www\.facebook\.com\/profile\.php\?id=61596340364013/i, 'Must list Facebook URL');
   assert.match(content, /https:\/\/wa\.me\/971504681889/i, 'Must list WhatsApp URL');
 });

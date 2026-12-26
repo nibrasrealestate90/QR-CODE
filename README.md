@@ -19,7 +19,7 @@
 | Platform | Role | Verified URL | Link Attribute |
 |---|---|---|---|
 | **WhatsApp** | Primary Direct Inquiry (Prominent) | `https://wa.me/971504681889` | `target="_blank" rel="noopener noreferrer"` |
-| **Instagram** | Portfolio & Daily Prints | `https://www.instagram.com/3dstudio_dubai/` | `target="_blank" rel="noopener noreferrer"` |
+| **Instagram** | Portfolio & Daily Prints | `https://www.instagram.com/little_makers_3d/` | `target="_blank" rel="noopener noreferrer"` |
 | **Facebook** | Community & Studio Updates | `https://www.facebook.com/profile.php?id=61596340364013` | `target="_blank" rel="noopener noreferrer"` |
 
 ---
@@ -85,9 +85,9 @@ Open `http://localhost:3000` in your desktop or mobile browser.
    - Click the prominent green-accented card.
    - It will open a new browser tab redirecting to WhatsApp chat with phone number `+971 50 468 1889`.
    - On mobile devices, it triggers the native WhatsApp application directly.
-2. **Instagram (`https://www.instagram.com/3dstudio_dubai/`):**
+2. **Instagram (`https://www.instagram.com/little_makers_3d/`):**
    - Click the Instagram card.
-   - It opens `https://www.instagram.com/3dstudio_dubai/` in a new tab or prompts to open the Instagram mobile app.
+   - It opens `https://www.instagram.com/little_makers_3d/` in a new tab or prompts to open the Instagram mobile app.
 3. **Facebook (`https://www.facebook.com/profile.php?id=61596340364013`):**
    - Click the Facebook card.
    - It opens `https://www.facebook.com/profile.php?id=61596340364013` in a new tab.

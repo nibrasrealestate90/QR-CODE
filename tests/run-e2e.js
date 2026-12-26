@@ -117,7 +117,7 @@ async function runE2ETests() {
         {
           name: 'Instagram',
           selector: 'a.action-card--instagram',
-          href: 'https://www.instagram.com/3dstudio_dubai/',
+          href: 'https://www.instagram.com/little_makers_3d/',
           prominent: false
         },
         {

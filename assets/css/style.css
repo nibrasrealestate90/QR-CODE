@@ -103,57 +103,42 @@ body {
 
 .logo-container {
   position: relative;
-  width: 104px;
-  height: 104px;
-  max-width: 104px;
-  max-height: 104px;
-  margin: 0 auto 20px auto;
+  width: 100%;
+  max-width: 164px;
+  margin: 0 auto 24px auto;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
 }
 
-.logo-elevation-ring {
-  position: absolute;
-  inset: -5px;
-  border-radius: 28px;
-  background: #FFFFFF;
-  border: 1px solid rgba(18, 19, 22, 0.08);
-  box-shadow: 
-    0 8px 20px -3px rgba(18, 19, 22, 0.06),
-    0 2px 6px -1px rgba(18, 19, 22, 0.03);
-  z-index: 0;
-}
-
 .brand-logo {
   position: relative;
   z-index: 1;
-  width: 104px;
-  height: 104px;
-  max-width: 104px;
-  max-height: 104px;
+  width: 100%;
+  max-width: 164px;
+  height: auto;
   object-fit: contain;
-  border-radius: 24px;
   display: block;
+  mix-blend-mode: multiply;
 }
 
 /* Hero Typography */
 .hero-title {
-  font-size: clamp(1.85rem, 5vw, 2.25rem);
-  font-weight: 800;
+  font-size: clamp(1.3rem, 3.8vw, 1.5rem);
+  font-weight: 700;
   color: var(--text-primary);
-  letter-spacing: -0.035em;
-  line-height: 1.18;
-  margin-bottom: 10px;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin-bottom: 8px;
 }
 
 .hero-subtitle {
-  font-size: 0.95rem;
+  font-size: 0.90625rem;
   color: var(--text-secondary);
-  max-width: 360px;
-  line-height: 1.5;
-  font-weight: 450;
+  max-width: 310px;
+  line-height: 1.52;
+  font-weight: 400;
   margin: 0 auto;
 }
 
@@ -173,10 +158,10 @@ body {
 .action-card {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   width: 100%;
-  min-height: 72px;
-  padding: 14px 18px;
+  min-height: 66px;
+  padding: 12px 16px;
   background-color: var(--card-bg);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
@@ -205,9 +190,9 @@ body {
 /* Icon Containers */
 .card-icon-wrapper {
   flex-shrink: 0;
-  width: 48px;
-  height: 48px;
-  border-radius: 14px;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -215,8 +200,8 @@ body {
 }
 
 .action-icon {
-  width: 24px;
-  height: 24px;
+  width: 22px;
+  height: 22px;
   fill: currentColor;
   display: block;
   transition: transform 0.2s ease;
@@ -255,10 +240,10 @@ body {
 }
 
 .action-label {
-  font-size: 1rem;
-  font-weight: 700;
+  font-size: 0.9375rem;
+  font-weight: 600;
   color: var(--text-primary);
-  letter-spacing: -0.015em;
+  letter-spacing: -0.012em;
   white-space: normal;
   word-break: break-word;
   line-height: 1.35;
@@ -312,30 +297,43 @@ body {
     font-size: 0.875rem;
   }
 
+  .logo-container,
+  .brand-logo {
+    max-width: 148px;
+  }
+
+  .logo-container {
+    margin-bottom: 20px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.875rem;
+  }
+
   .main-card {
     padding: 24px 12px;
   }
 
   .action-card {
-    padding: 12px 14px;
+    padding: 11px 14px;
     gap: 12px;
-    min-height: 66px;
+    min-height: 62px;
   }
 
   .card-icon-wrapper {
-    width: 44px;
-    height: 44px;
+    width: 40px;
+    height: 40px;
   }
 
   .action-icon {
-    width: 22px;
-    height: 22px;
+    width: 20px;
+    height: 20px;
   }
 }
 
 @media (min-width: 600px) {
   .main-card {
-    padding: 44px 32px;
+    padding: 40px 32px;
     background-color: #FFFFFF;
     border: 1px solid rgba(18, 19, 22, 0.06);
     border-radius: 28px;

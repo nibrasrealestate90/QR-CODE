@@ -31,7 +31,7 @@ test('index.html contains all 3 social buttons with exact links, targets, and re
   const content = fs.readFileSync(htmlPath, 'utf8');
   
   // Instagram
-  assert.ok(content.includes('https://www.instagram.com/3dstudio_dubai/'), 'Instagram URL must match exactly');
+  assert.ok(content.includes('https://www.instagram.com/little_makers_3d/'), 'Instagram URL must match exactly');
   assert.match(content, /Follow us on Instagram/i, 'Instagram label must match spec');
 
   // Facebook
@@ -43,7 +43,7 @@ test('index.html contains all 3 social buttons with exact links, targets, and re
   assert.match(content, /Chat with us on WhatsApp/i, 'WhatsApp label must match spec');
 
   // Target and Rel security
-  const linkMatches = content.match(/<a\s+[^>]*href=["'](https:\/\/(?:www\.instagram\.com\/3dstudio_dubai\/|www\.facebook\.com\/profile\.php\?id=61596340364013|wa\.me\/971504681889))["'][^>]*>/gi);
+  const linkMatches = content.match(/<a\s+[^>]*href=["'](https:\/\/(?:www\.instagram\.com\/little_makers_3d\/|www\.facebook\.com\/profile\.php\?id=61596340364013|wa\.me\/971504681889))["'][^>]*>/gi);
   assert.ok(linkMatches && linkMatches.length === 3, 'Should find 3 matching social links');
 
   for (const tag of linkMatches) {
